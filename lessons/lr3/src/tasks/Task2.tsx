@@ -26,19 +26,22 @@ function Button({
   children,
   ...props
 }: ButtonProps) {
-  // TODO: заполните классы
+  //Базовые классы
+  const baseClasses = 'rounded font-medium transition-colors';
+
+  //Варианты оформления
   const variantClasses: Record<ButtonVariant, string> = {
-    primary: '',
-    secondary: '',
+    primary: 'bg-blue-500 text-white hover:bg-blue-600',
+    secondary: 'bg-gray-500 text-white hover:bg-gray-600',
   };
 
+  //Размеры
   const sizeClasses: Record<ButtonSize, string> = {
-    small: '',
-    medium: '',
+    small: 'px-3 py-1 text-sm',
+    medium: 'px-4 py-2',
   };
 
-  const baseClasses = '';
-
+  // Итоговые классы
   const buttonClasses = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${className}`;
 
   return (
